@@ -1,0 +1,318 @@
+{
+  "expression_ecrite": [
+    {
+      "combinaisons": [
+        {
+          "numero": 10,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous venez de vous installer dans un nouveau logement. Vous recherchez une colocataire. Vous écrivez une annonce avec toutes les informations utiles sur le logement (lieu, taille, loyer, etc.).",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous avez commencé une nouvelle activité de loisir (danse, peinture, sport, etc.). Vous écrivez un message à vos amis pour raconter votre expérience et pour donner votre opinion sur cette activité.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "La Gratuité des Musées : Pour ou Contre",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "La gratuité est l’une des valeurs fondatrices du musée, elle fait référence au droit de partage de la culture. Tous les professionnels de la culture sont d’accord pour aller vers une démocratisation culturelle et donc réduire les distances à la visite d’un musée. À la différence du théâtre ou de l’opéra, il y a une tradition de gratuité depuis la création des musées : un dimanche par mois, l’entrée dans les musées nationaux est gratuite pour tout le monde. Cette mesure a pour objectif d’attirer de nouveaux visiteurs. En effet, le musée est avant tout un lieu d’éducation qui doit accueillir le plus grand nombre. D’après http://www.ouest-france.fr"
+                },
+                {
+                  "numero": 2,
+                  "texte": "La gratuité totale dans les musées est une fausse bonne idée car elle fait croire au public que la culture est gratuite. Or les musées ont besoin d’un financement pour entretenir et développer leurs collections. Par contre, la mise en place de prix réduits pour des publics choisis est une solution plus adaptée. Pour que ce dispositif soit efficace, il faut accompagner les catégories de visiteurs auxquelles s’adressent les réductions, comme par exemple organiser des visites pour les adolescents ou les personnes à mobilité réduite. Ouvrir les portes du musée ne suffit pas : il faut créer une relation active entre le musée et ses publics grâce à des activités spécifiques."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous cherchez un(e) partenaire de sport. Vous publiez un message sur le site Internet des étudiants de votre école. Vous précisez vos disponibilités.",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous venez d’arriver dans un nouveau pays. Vous écrivez à vos amis pour leur raconter votre arrivée et décrire vos premières impressions.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "La télévision : Un Danger pour les Enfants ?",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Les enfants sont fascinés par la télévision et beaucoup de parents laissent leurs enfants la regarder sans mettre de limites. Le petit écran peut être pratique pour occuper les enfants après une longue journée de travail. Le problème, c’est que la télévision limite la créativité des enfants. En effet, elle leur donne un produit déjà complet (image, son, histoire) et les enfants n’ont plus besoin de développer leur imagination dans le jeu ou la lecture. Or, le jeu et la lecture sont nécessaires au développement des enfants et la télévision peut nuire à l’imagination et dévaloriser ces deux activités essentielles à l’enfance."
+                },
+                {
+                  "numero": 2,
+                  "texte": "Aujourd’hui, les chaînes de télévision proposent une grande variété d’émissions pour la jeunesse de bonne qualité. Toutefois, les parents doivent éviter de laisser leurs enfants regarder passivement la télévision. Au contraire, les spécialistes recommandent de les accompagner dans le choix des programmes et également de se mettre d’accord sur le nombre d’heures passées devant la télévision. Il s’agit d’aider les enfants à développer leurs goûts, à comprendre ce qu’ils aiment et à savoir quand éteindre le petit écran. La télévision peut ainsi être bénéfique pour les enfants, si son usage est limité et bien maîtrisé."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous voulez passer des vacances en France. Vous envoyez un courriel à un hôtel pour faire une réservation. Vous donnez toutes les informations nécessaires (personnes, dates, services souhaités, coordonnées, etc.).",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous avez vu un spectacle qui vous a plu. Vous publiez un message sur votre blog. Dans votre message, vous décrivez le spectacle que vous avez vu et vous expliquez pourquoi il vous a plu.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "Le Réchauffement Climatique et ses Conséquences",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Selon le rapport d’une ONG (organisation non gouvernementale), il y aura en 2050 un milliard d’êtres humains qui devront migrer à cause de problèmes environnementaux : ils devront se déplacer à cause des grands projets (la construction de barrages hydroélectriques), ou en raison de phénomènes liés au réchauffement climatique (inondation et montée des eaux sur les côtes), ou encore pour fuir les conflits dus aux bouleversements démographiques de la planète. Les gouvernements futurs ne pourront plus minimiser le problème : il faudra s’occuper de ces changements démographiques avec beaucoup de sérieux et de dynamisme afin d’éviter des catastrophes."
+                },
+                {
+                  "numero": 2,
+                  "texte": "Je me méfie un peu du catastrophisme de certains experts au sujet du réchauffement climatique. C’est vrai que si la Terre continue de se réchauffer au même rythme que ces dernières années, il va y avoir très rapidement des effets concrets. Mais les prévisions sur le climat peuvent être fausses. Et les effets ne seront pas forcément négatifs partout. Avec le réchauffement et la fonte des glaces par exemple, il deviendra plus facile de faire des cultures dans le nord de la Russie ou en Scandinavie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous allez séjourner un an en France et vous recherchez un logement. Vous écrivez un courriel à un(e) ami(e) pour lui demander de vous aider dans vos recherches. Vous lui communiquez toutes les informations utiles (dates, nombre de personnes, budget, type de logement, etc.).",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous revenez d’un voyage à l’étranger. Vous écrivez à un(e) ami(e) francophone pour lui raconter le déroulement de votre séjour. Vous lui expliquez pourquoi vous avez apprécié ce pays afin de lui donner envie de le visiter.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "Le Partage de sa Vie Privée sur Internet",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Pour les parents d’adolescents, le fait de partager sur Internet tous les événements de la vie privée, importants ou ordinaires, est une véritable source d’inquiétude. Ils considèrent leurs enfants comme naïfs, car ils publient des informations personnelles qui pourraient un jour avoir de graves conséquences. Ces informations pourraient, par exemple, influencer un futur employeur ou être utilisées contre eux. Leur identité pourrait également être menacée si une personne malhonnête décidait d’utiliser des renseignements concernant leur vie privée."
+                },
+                {
+                  "numero": 2,
+                  "texte": "Nous vivons dans une société numérique où presque rien n’est caché. Les réseaux sur Internet (sociaux, professionnels, etc.) permettent à chacun d’accéder à nos informations personnelles et de suivre nos activités quotidiennes. Pour les personnes qui savent utiliser ces outils, ils représentent de nombreuses opportunités. Ils permettent, par exemple, de se faire connaître. Grâce à des articles, des images ou des commentaires, chacun peut se présenter sur Internet et ainsi valoriser sa personnalité, son travail ou ses compétences."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous avez emménagé dans une nouvelle ville il y a un mois. Écrivez un courriel à votre ami Léo pour lui donner de vos nouvelles. Racontez-lui comment est votre appartement, décrivez votre quartier, donnez votre avis sur la ville en général et parlez-lui des activités que vous pratiquez.",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous avez participé à une fête traditionnelle, soit dans votre pays, soit à l’étranger. Rédigez un article pour votre blog afin de raconter cette fête et d’expliquer pourquoi vous l’avez appréciée.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "Les Parcs Zoologique : Pour ou Contre ?",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Les animaux sauvages souffrent terriblement de la vie en captivité, aussi bien physiquement que mentalement. Si les zoos voulaient vraiment aider les animaux, ils demanderaient au public de faire des dons pour des programmes qui les protègent dans leur habitat naturel. À la fin de la journée, quand le visiteur rentre chez lui, les animaux, eux, restent piégés comme des objets d’exposition vivants, jusqu’au jour de leur mort, à des milliers de kilomètres de leur vraie maison."
+                },
+                {
+                  "numero": 2,
+                  "texte": "Beaucoup de personnes confondent souvent zoos et conditions de vie dans les zoos. Il faut sortir de l’idée du zoo-prison opposée à celle de la vie sauvage et donc heureuse. Le zoo offre non seulement un espace culturel pour les enfants et leurs parents mais aussi un espace de repos et de reproduction pour des espèces souvent menacées. Certains zoos sont exemplaires : la longue liste des naissances le prouve."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous voulez organiser une soirée avec votre classe de français. Vous écrivez un courriel à vos camarades. Vous expliquez votre projet. Vous proposez un lieu et une date. Vous demandez de l’aide aux étudiants de la classe pour organiser cette soirée.",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Un magazine propose au public une rubrique intitulée « Mon roman ou mon film préféré ». Vous écrivez un article pour ce magazine. Vous présentez votre roman ou votre film préféré, et vous expliquez pourquoi il faut le lire ou le regarder.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "L’Énergie Nucléaire : Pour ou Contre",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "L’énergie nucléaire présente plusieurs intérêts qu’il faut rappeler. Alors que tous les chiffres montrent que la consommation d’électricité augmente, l’énergie nucléaire permet une production à un coût raisonnable. Ensuite, elle assure l’indépendance énergétique de notre pays. C’est important car la France n’a pas les ressources naturelles nécessaires pour produire de l’électricité. De plus, l’énergie nucléaire est une énergie propre, c’est-à-dire qui a des conséquences modérées sur notre environnement. Ce n’est pas le cas des énergies traditionnelles. Voilà pourquoi, aujourd’hui, l’énergie nucléaire reste une solution sûre et utile pour répondre aux besoins de notre pays."
+                },
+                {
+                  "numero": 2,
+                  "texte": "L’utilisation de l’énergie nucléaire n’est absolument plus nécessaire aujourd’hui, parce qu’il existe de nombreuses solutions pour produire une énergie propre et utile au développement durable. Certains pays ont fait le choix de la force du vent, c’est ce qu’on appelle l’énergie éolienne. En France aussi, cette nouvelle production prend une place de plus en plus importante. C’est également le cas de l’énergie solaire : les rayons du soleil sont une source d’énergie gratuite et disponible. Grâce aux techniques actuelles, il est devenu facile de l’exploiter."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "” Écrivez la meilleure description de votre quartier (activités, vie locale, environnement…) ! Un repas au restaurant sera offert au gagnant ou à la gagnante ! “ Sur ce site Internet, vous participez au jeu organisé par votre ville. Vous décrivez votre quartier et vous expliquez ce que vous aimez.",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous avez participé à l’événement « Une journée sans voiture » organisé par votre ville pour limiter la pollution. Sur le site Internet de la ville, vous écrivez un message pour raconter votre expérience et donner votre avis sur cet événement.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "Les Rendez-Vous Médicaux",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Aline, 46 ans « Je suis très contente de pouvoir organiser mes rendez-vous chez le médecin à distance. Un ordinateur, une caméra et une bonne connexion me permettent de le voir plus souvent qu’avant. En effet, j’habite très loin du cabinet et, en plus, je ne conduis pas. J’évite ainsi le temps perdu dans les transports en commun et dans la salle d’attente, c’est beaucoup plus pratique pour mon organisation. La consultation en ligne permet de régler beaucoup de problèmes, et c’est toujours plus agréable de rester à la maison quand on est malade. »"
+                },
+                {
+                  "numero": 2,
+                  "texte": "Marianne, 87 ans « J’ai essayé plusieurs fois les rendez-vous en ligne avec mon médecin. Malheureusement, je n’arrive pas très bien à utiliser mon ordinateur ou ma tablette. Les nouvelles technologies, c’est difficile pour les personnes de mon âge ! De plus, je préfère le contact avec mon médecin. Je suis sa patiente depuis plus de 40 ans. Pour moi, aller chez mon médecin c’est un peu comme si j’allais voir un ami que je connais depuis longtemps. En plus, il connaît très bien tous mes problèmes de santé et cela me permet de sortir et de discuter. »"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Vous allez bientôt déménager et vos amis ont proposé de vous aider. Vous leur écrivez un message collectif pour expliquer comment la journée va s’organiser (lieux, horaires, trajet, durée, tâches à faire, etc.).",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Un site internet propose au public un concours sur le thème « Votre plus belle fête, racontez-la-nous ». Vous participez au concours. Dans votre texte, vous racontez comment s’est passé l’évènement (anniversaire, fête traditionnelle, etc.) et vous expliquez quel souvenir vous en gardez !",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "Le Travail : Favorable ou Défavorable ?",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Le travail occupe une place centrale dans nos vies. Depuis l’enfance, on nous demande souvent : « Que veux-tu faire plus tard ? ». Travailler devrait rimer avec réussite et épanouissement, mais pour beaucoup, cela signifie plutôt fatigue et contraintes. Aujourd’hui, certains estiment qu’on ne consacre pas assez de temps à sa famille ou à ses amis. Selon eux, il est urgent de repenser la place du travail dans notre société. Travailler moins offrirait plus de temps libre et améliorerait la qualité de vie."
+                },
+                {
+                  "numero": 2,
+                  "texte": "D’autres ont choisi de quitter leur emploi pour changer de mode de vie. Pourtant, travailler reste essentiel aujourd’hui. La question : « Tu fais quoi dans la vie ? » est souvent posée lors d’une rencontre. Cela montre que l’emploi fait partie de notre identité. Selon le spécialiste Jean-Daniel Remond, l’entreprise est un lieu fondamental : les relations quotidiennes, les réseaux, les amitiés, le sentiment d’être utile mais aussi les difficultés participent à la construction de soi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Un proche souhaite voyager pour découvrir un nouveau pays. Vous lui écrivez un message pour lui présenter votre pays et ses traditions. Vous lui conseillez des lieux à visiter, des monuments et des sites touristiques.",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Vous venez de commencer un nouveau travail. Vous envoyez un courriel à vos proches pour raconter votre première semaine. Vous décrivez l’entreprise, votre poste et les tâches que vous réalisez.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "L’Égalité des Femmes et Hommes au Travail",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "Dans certaines régions, notamment au Québec, l’égalité entre les femmes et les hommes est de plus en plus visible. De nombreuses femmes occupent aujourd’hui des postes de direction et exercent des professions autrefois réservées aux hommes, comme dans la construction ou la gestion. Grâce aux lois sur l’égalité et à l’évolution des mentalités, les femmes peuvent accéder aux mêmes carrières que les hommes sans discrimination."
+                },
+                {
+                  "numero": 2,
+                  "texte": "Malgré les progrès réalisés, des inégalités existent encore dans le monde du travail. Certains métiers restent majoritairement occupés par des femmes, comme ceux d’assistante maternelle ou de sage-femme. Par ailleurs, certaines personnes considèrent encore que les femmes devraient privilégier leur rôle familial plutôt que des fonctions exigeantes ou à responsabilités. Il reste donc du chemin à parcourir pour assurer une véritable égalité des chances entre les femmes et les hommes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "numero": 1,
+          "taches": [
+            {
+              "numero": 1,
+              "consigne": "Écrivez un message à vos amis pour leur proposer de passer un week-end avec vous pour faire du sport.",
+              "min_mots": 60,
+              "max_mots": 120
+            },
+            {
+              "numero": 2,
+              "consigne": "Écrivez un article de blog sur un forum pour raconter pourquoi vous avez décidé de changer vos habitudes alimentaires.",
+              "min_mots": 120,
+              "max_mots": 150
+            },
+            {
+              "numero": 3,
+              "theme": "La Sieste au Travail. Pour ou Contre ?",
+              "documents": [
+                {
+                  "numero": 1,
+                  "texte": "La sieste au travail peut avoir de nombreux avantages pour les employés et les entreprises. En permettant aux travailleurs de faire une petite sieste, cela peut aider à augmenter leur productivité et à améliorer leur santé et leur bien-être. Les siestes courtes peuvent aider à améliorer la vigilance et la concentration, réduire les niveaux de stress et améliorer l’humeur. En outre, la pratique de la sieste peut aider à réduire les coûts pour les employeurs en diminuant les coûts liés à la fatigue et aux accidents du travail. Il est donc important pour les entreprises de considérer les avantages potentiels de la sieste au travail et d’envisager d’offrir cette option à leur personnel."
+                },
+                {
+                  "numero": 2,
+                  "texte": "Malgré les nombreux avantages de la sieste au travail, il peut être difficile pour toutes les entreprises de mettre en place des lits et des salles dédiées à cette pratique. Cela peut être dû à des contraintes financières ou logistiques, ou encore à des politiques de travail strictes qui ne permettent pas aux employés de faire des siestes pendant les heures de travail. En outre, certains travailleurs peuvent ne pas se sentir à l’aise de faire une sieste au travail, ce qui peut limiter l’adoption de cette pratique. Il est donc important pour les entreprises de considérer les avantages et les limites de la sieste au travail et de trouver des solutions créatives pour permettre à leurs employés de se reposer et de se régénérer pendant la journée de travail."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
